@@ -1,0 +1,13 @@
+{
+  "version": "1.1.3",
+  "name": "StackManager-Mobile-1.1.3.apk",
+  "url": "https://gitee.com/creastuer/stack-manager/releases/download/mobile-v1.1.3/StackManager-Mobile-1.1.3.apk",
+  "mirrors": [
+    "https://github.com/creatrue/stack-manager1/releases/download/mobile-v1.1.3/StackManager-Mobile-1.1.3.apk"
+  ],
+  "size": 48716567,
+  "sha256": "1254d59b16ba94d771ace57e7ae3521282e06ed706d10d49a639a2f2c7355329",
+  "notes": "- 修复自动更新检查失败（HTTP 403）：更新清单请求不再携带本机 Referer，并增加 Gitee API、GitHub 两个备用清单源，避免被源站拒绝\n- 安装包下载同步走免 Referer 请求，SHA256 校验与直接安装流程不变\n- 说明：v1.1.0 / v1.1.1 内置的旧版检查代码无法远程修正，需要手动安装本版（v1.1.3）一次；从本版起之后的每次小更新都可以在 App 内直接检查、下载并安装",
+  "page": "https://gitee.com/creastuer/stack-manager/releases/download/mobile-v1.1.3/StackManager-Mobile-1.1.3.apk",
+  "updated": "2026-12-24 13:00"
+}
